@@ -1,0 +1,25 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    padding: 10px 20px; 
+}
+
+header{
+    display:flex;
+    justify-content: space-between;
+}
+.grupo-flex{
+    display: flex;
+    justify-content: space-between;
+}
+
+.bloqueDescripcion{
+    width: 60%;
+    padding: 30px 20px;
+}
+
+.parrafoTexto{
+    display: flex;
+    text-align: justify;
+}
+
